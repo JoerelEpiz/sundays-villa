@@ -1,0 +1,816 @@
+# Copyright (C) 2026 OK Multimedia
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tapas Restaurant 0.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/tapas-restaurant\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-24T09:49:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: tapas-restaurant\n"
+
+#. Theme Name of the theme
+#: style.css
+#: functions.php:84
+#: patterns/footer.php:17
+#: patterns/header.php:15
+msgid "Tapas Restaurant"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A warm, elegant block theme for Spanish restaurants, tapas bars and family-run eateries by the sea. Full-width photo slider, house specialties, a daily menu card, a printed-style menu with prices, a dish gallery, opening hours and a booking call to action, all editable from the Site Editor."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "OK Multimedia"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://okmultimedia.com"
+msgstr ""
+
+#: functions.php:33
+msgid "Slide"
+msgstr ""
+
+#: functions.php:34
+msgid "Previous slide"
+msgstr ""
+
+#: functions.php:35
+msgid "Next slide"
+msgstr ""
+
+#: functions.php:36
+msgid "Pause slideshow"
+msgstr ""
+
+#: functions.php:37
+msgid "Play slideshow"
+msgstr ""
+
+#. translators: %s: price amount. Translators can change the currency symbol and where it goes.
+#: functions.php:67
+#, php-format
+msgid "%s €"
+msgstr ""
+
+#. translators: Sample phone number shown in the footer and the "Visit us" section.
+#: functions.php:77
+msgid "+34 600 000 000"
+msgstr ""
+
+#: patterns/daily-menu.php
+msgctxt "Pattern title"
+msgid "Daily menu card"
+msgstr ""
+
+#: patterns/daily-menu.php
+msgctxt "Pattern description"
+msgid "The menu of the day, written by hand. Change the dishes every morning in a few seconds."
+msgstr ""
+
+#: patterns/daily-menu.php:16
+#: patterns/daily-menu.php:34
+msgid "Menú del día"
+msgstr ""
+
+#: patterns/daily-menu.php:19
+msgid "Today's menu, written this morning"
+msgstr ""
+
+#: patterns/daily-menu.php:22
+msgid "Every weekday at lunchtime: a starter, a main course and a dessert, chosen by the kitchen with what the market and the boats brought in. Bread and a glass of house wine or water included."
+msgstr ""
+
+#: patterns/daily-menu.php:25
+msgid "Monday to Friday, 13:00 to 16:00. Tell us about any allergy and we will adapt the dish."
+msgstr ""
+
+#: patterns/daily-menu.php:37
+msgid "To start"
+msgstr ""
+
+#: patterns/daily-menu.php:40
+msgid "Salmorejo with egg and ham"
+msgstr ""
+
+#: patterns/daily-menu.php:40
+msgid "or warm octopus salad"
+msgstr ""
+
+#: patterns/daily-menu.php:43
+msgid "Main course"
+msgstr ""
+
+#: patterns/daily-menu.php:46
+msgid "Grilled sea bream of the day"
+msgstr ""
+
+#: patterns/daily-menu.php:46
+msgid "or slow-cooked pork cheeks"
+msgstr ""
+
+#: patterns/daily-menu.php:49
+msgid "Dessert"
+msgstr ""
+
+#: patterns/daily-menu.php:52
+msgid "Crema catalana or fresh fruit"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php:20
+msgid "Spanish cooking by the sea since 1987. Family recipes, local fish and the best products from every corner of Spain."
+msgstr ""
+
+#: patterns/footer.php:27
+msgid "Find us"
+msgstr ""
+
+#: patterns/footer.php:30
+msgid "Paseo del Puerto, 12"
+msgstr ""
+
+#: patterns/footer.php:30
+msgid "Old fishing harbour"
+msgstr ""
+
+#: patterns/footer.php:37
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/footer.php:40
+msgid "Tuesday to Sunday"
+msgstr ""
+
+#: patterns/footer.php:40
+msgid "Lunch 13:00 to 16:30"
+msgstr ""
+
+#: patterns/footer.php:40
+msgid "Dinner 20:00 to 23:30"
+msgstr ""
+
+#. translators: %s: OK Multimedia link.
+#: patterns/footer.php:52
+#, php-format
+msgid "Tapas Restaurant theme by %s"
+msgstr ""
+
+#: patterns/gallery.php
+msgctxt "Pattern title"
+msgid "Dish gallery"
+msgstr ""
+
+#: patterns/gallery.php:9
+msgid "Cecina de León with Zamorano cheese"
+msgstr ""
+
+#: patterns/gallery.php:10
+msgid "Seafood paella to share"
+msgstr ""
+
+#: patterns/gallery.php:11
+msgid "Octopus by the harbour"
+msgstr ""
+
+#: patterns/gallery.php:12
+msgid "White anchovies in vinegar"
+msgstr ""
+
+#: patterns/gallery.php:13
+msgid "Patatas bravas at the bar"
+msgstr ""
+
+#: patterns/gallery.php:14
+msgid "Spanish potato omelette"
+msgstr ""
+
+#: patterns/gallery.php:15
+msgid "Padrón peppers with sea salt"
+msgstr ""
+
+#: patterns/gallery.php:16
+#: patterns/menu.php:39
+msgid "Crema catalana"
+msgstr ""
+
+#: patterns/gallery.php:22
+msgid "A taste of Spain"
+msgstr ""
+
+#: patterns/gallery.php:25
+msgid "From our tables"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php:23
+msgid "Specialties"
+msgstr ""
+
+#: patterns/header.php:24
+msgid "Menu"
+msgstr ""
+
+#: patterns/header.php:25
+msgid "Gallery"
+msgstr ""
+
+#: patterns/header.php:26
+msgid "Visit us"
+msgstr ""
+
+#: patterns/header.php:41
+#: patterns/hero-slider.php:35
+msgid "Book a table"
+msgstr ""
+
+#: patterns/hero-slider.php
+msgctxt "Pattern title"
+msgid "Photo slider"
+msgstr ""
+
+#: patterns/hero-slider.php
+msgctxt "Pattern description"
+msgid "Full-width fading slider. Each cover block inside is one slide: change its photo and text in the editor, duplicate it to add more."
+msgstr ""
+
+#: patterns/hero-slider.php:10
+msgid "Bienvenidos"
+msgstr ""
+
+#: patterns/hero-slider.php:10
+msgid "Spanish cooking by the sea"
+msgstr ""
+
+#: patterns/hero-slider.php:10
+msgid "A family table in the old fishing village, open every day for lunch and dinner."
+msgstr ""
+
+#: patterns/hero-slider.php:11
+msgid "The olive tree terrace"
+msgstr ""
+
+#: patterns/hero-slider.php:11
+msgid "Lunch in the shade"
+msgstr ""
+
+#: patterns/hero-slider.php:11
+msgid "Our century-old olive tree keeps you cool while you share a few tapas."
+msgstr ""
+
+#: patterns/hero-slider.php:12
+msgid "The pier"
+msgstr ""
+
+#: patterns/hero-slider.php:12
+msgid "Dinner over the water"
+msgstr ""
+
+#: patterns/hero-slider.php:12
+msgid "Fresh fish from the morning boats, served a few steps from the sea."
+msgstr ""
+
+#: patterns/hero-slider.php:13
+msgid "The stone patio"
+msgstr ""
+
+#: patterns/hero-slider.php:13
+msgid "Where the family eats"
+msgstr ""
+
+#: patterns/hero-slider.php:13
+msgid "Long wooden tables, olive oil from home and recipes that never left the kitchen."
+msgstr ""
+
+#: patterns/hero-slider.php:14
+msgid "Every evening"
+msgstr ""
+
+#: patterns/hero-slider.php:14
+msgid "The best sunset on the coast"
+msgstr ""
+
+#: patterns/hero-slider.php:14
+msgid "Book a table by the water and let the evening go slowly."
+msgstr ""
+
+#: patterns/hero-slider.php:38
+msgid "See the menu"
+msgstr ""
+
+#: patterns/menu.php
+msgctxt "Pattern title"
+msgid "Menu with prices"
+msgstr ""
+
+#: patterns/menu.php
+msgctxt "Pattern description"
+msgid "A printed-style menu in two columns. Each dish is one line: name, dotted leader and price. Duplicate a line to add a dish."
+msgstr ""
+
+#: patterns/menu.php:11
+msgid "From the sea"
+msgstr ""
+
+#: patterns/menu.php:13
+#: patterns/specialties.php:9
+msgid "Gambas al ajillo"
+msgstr ""
+
+#: patterns/menu.php:13
+msgid "Prawns in garlic and chilli oil"
+msgstr ""
+
+#: patterns/menu.php:14
+#: patterns/specialties.php:10
+msgid "Pulpo a la gallega"
+msgstr ""
+
+#: patterns/menu.php:14
+msgid "Octopus, potato, paprika"
+msgstr ""
+
+#: patterns/menu.php:15
+msgid "Boquerones en vinagre"
+msgstr ""
+
+#: patterns/menu.php:15
+msgid "White anchovies, garlic, parsley"
+msgstr ""
+
+#: patterns/menu.php:16
+msgid "Paella de marisco"
+msgstr ""
+
+#: patterns/menu.php:16
+msgid "Seafood rice, per person, minimum two"
+msgstr ""
+
+#: patterns/menu.php:20
+msgid "From the land"
+msgstr ""
+
+#: patterns/menu.php:22
+msgid "Jamón ibérico de bellota"
+msgstr ""
+
+#: patterns/menu.php:22
+msgid "Hand-carved acorn-fed ham"
+msgstr ""
+
+#: patterns/menu.php:23
+msgid "Cecina de León con queso zamorano"
+msgstr ""
+
+#: patterns/menu.php:23
+msgid "Cured beef and sheep cheese from the north"
+msgstr ""
+
+#: patterns/menu.php:24
+#: patterns/specialties.php:12
+msgid "Croquetas de jamón"
+msgstr ""
+
+#: patterns/menu.php:24
+msgid "Six homemade croquettes"
+msgstr ""
+
+#: patterns/menu.php:25
+msgid "Tortilla española"
+msgstr ""
+
+#: patterns/menu.php:25
+msgid "Potato omelette, slightly runny"
+msgstr ""
+
+#: patterns/menu.php:29
+msgid "From the garden"
+msgstr ""
+
+#: patterns/menu.php:31
+msgid "Patatas bravas"
+msgstr ""
+
+#: patterns/menu.php:31
+msgid "Spicy sauce and garlic aioli"
+msgstr ""
+
+#: patterns/menu.php:32
+msgid "Pimientos de Padrón"
+msgstr ""
+
+#: patterns/menu.php:32
+msgid "Some are hot, some are not"
+msgstr ""
+
+#: patterns/menu.php:33
+msgid "Pan con tomate"
+msgstr ""
+
+#: patterns/menu.php:33
+msgid "Toasted bread, tomato, olive oil"
+msgstr ""
+
+#: patterns/menu.php:37
+msgid "Desserts"
+msgstr ""
+
+#: patterns/menu.php:39
+msgid "Burnt sugar custard"
+msgstr ""
+
+#: patterns/menu.php:40
+msgid "Tarta de queso"
+msgstr ""
+
+#: patterns/menu.php:40
+msgid "Creamy baked cheesecake"
+msgstr ""
+
+#: patterns/menu.php:41
+msgid "Churros con chocolate"
+msgstr ""
+
+#: patterns/menu.php:41
+msgid "For two, to share"
+msgstr ""
+
+#: patterns/menu.php:50
+msgid "La carta"
+msgstr ""
+
+#: patterns/menu.php:53
+msgid "Our menu"
+msgstr ""
+
+#: patterns/menu.php:83
+msgid "Prices include VAT. Ask our team for the allergen list of every dish."
+msgstr ""
+
+#: patterns/no-results.php
+msgctxt "Pattern title"
+msgid "No results"
+msgstr ""
+
+#: patterns/no-results.php:9
+msgid "Nothing here yet."
+msgstr ""
+
+#: patterns/page-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/page-404.php:9
+msgid "This table is not set"
+msgstr ""
+
+#: patterns/page-404.php:12
+msgid "The page you are looking for is not here. Go back to the home page and have a look at the menu."
+msgstr ""
+
+#: patterns/page-404.php:16
+msgid "Back to the home page"
+msgstr ""
+
+#: patterns/specialties.php
+msgctxt "Pattern title"
+msgid "House specialties"
+msgstr ""
+
+#: patterns/specialties.php:9
+msgid "Prawns sizzling in garlic, chilli and our own olive oil. Bring bread."
+msgstr ""
+
+#: patterns/specialties.php:10
+msgid "Tender octopus on potatoes with smoked paprika and sea salt."
+msgstr ""
+
+#: patterns/specialties.php:11
+msgid "Jamón ibérico"
+msgstr ""
+
+#: patterns/specialties.php:11
+msgid "Acorn-fed Iberian ham, carved by hand to order."
+msgstr ""
+
+#: patterns/specialties.php:12
+msgid "Six creamy ham croquettes, the grandmother's recipe."
+msgstr ""
+
+#: patterns/specialties.php:18
+msgid "From our kitchen"
+msgstr ""
+
+#: patterns/specialties.php:21
+msgid "House specialties"
+msgstr ""
+
+#: patterns/specialties.php:24
+msgid "The four dishes our regulars order before even looking at the menu."
+msgstr ""
+
+#: patterns/visit.php
+msgctxt "Pattern title"
+msgid "Visit us and book"
+msgstr ""
+
+#: patterns/visit.php:15
+msgid "Terrace with an olive tree facing the sea"
+msgstr ""
+
+#: patterns/visit.php:22
+msgid "Come and see us"
+msgstr ""
+
+#: patterns/visit.php:25
+msgid "Book your table by the sea"
+msgstr ""
+
+#: patterns/visit.php:28
+msgid "Paseo del Puerto, 12, in the old fishing harbour. Terrace tables at sunset go fast in summer: call us a day before."
+msgstr ""
+
+#: patterns/visit.php:33
+msgid "Monday"
+msgstr ""
+
+#: patterns/visit.php:33
+msgid "Closed"
+msgstr ""
+
+#: patterns/visit.php:36
+msgid "Tuesday to Friday"
+msgstr ""
+
+#. translators: Opening hours (lunch · dinner). Adapt the time format to your locale.
+#: patterns/visit.php:38
+msgid "13:00 – 16:30 · 20:00 – 23:30"
+msgstr ""
+
+#: patterns/visit.php:42
+msgid "Saturday and Sunday"
+msgstr ""
+
+#. translators: Opening hours (lunch · dinner). Adapt the time format to your locale.
+#: patterns/visit.php:44
+msgid "12:30 – 17:00 · 20:00 – 00:00"
+msgstr ""
+
+#. translators: %s: phone number.
+#: patterns/visit.php:53
+#, php-format
+msgid "Call %s"
+msgstr ""
+
+#: patterns/welcome.php
+msgctxt "Pattern title"
+msgid "Welcome with emblem"
+msgstr ""
+
+#: patterns/welcome.php:15
+msgid "Tapas Restaurant emblem: olives, a glass of wine and the village by the sea"
+msgstr ""
+
+#: patterns/welcome.php:22
+msgid "Our story"
+msgstr ""
+
+#: patterns/welcome.php:25
+msgid "Three generations at the same table"
+msgstr ""
+
+#: patterns/welcome.php:28
+msgid "It all started with a grandmother, a clay pot and a handful of fishermen who came in every evening. Today the village has grown, but the kitchen still works the same way: fish bought on the harbour at dawn, olive oil from our own trees and slow recipes with no shortcuts."
+msgstr ""
+
+#: patterns/welcome.php:31
+msgid "We are not a luxury restaurant. We are something better: a place where you are treated like family and eat like a king."
+msgstr ""
+
+#: patterns/welcome.php:34
+msgid "Carmen, Antonio and the whole family"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cream"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Sand"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Terracotta"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark terracotta"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Olive"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "S"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "M"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "L"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Cormorant Garamond"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Karla"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Caveat"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
+
+#: inc/about.php
+msgid "About Tapas Restaurant"
+msgstr ""
+
+#: inc/about.php
+msgid "Welcome to Tapas Restaurant"
+msgstr ""
+
+#: inc/about.php
+msgid "Thank you for using Tapas Restaurant. Here is how to make it yours in a few minutes."
+msgstr ""
+
+#: inc/about.php
+msgid "Get started"
+msgstr ""
+
+#: inc/about.php
+msgid "Open the Site Editor and click any text, photo or price to change it."
+msgstr ""
+
+#: inc/about.php
+msgid "Add sections from the Patterns tab: look for the Tapas Restaurant category."
+msgstr ""
+
+#: inc/about.php
+msgid "Change the colours and fonts in Styles."
+msgstr ""
+
+#: inc/about.php
+msgid "Open the Site Editor"
+msgstr ""
+
+#: inc/about.php
+msgid "Tapas Restaurant PRO"
+msgstr ""
+
+#: inc/about.php
+msgid "Need more for your restaurant? The PRO version is a separate, paid theme by OK Multimedia that adds:"
+msgstr ""
+
+#: inc/about.php
+msgid "Colour styles: Greece, Portugal, Italy and Spain."
+msgstr ""
+
+#: inc/about.php
+msgid "A wine list, events and group menus."
+msgstr ""
+
+#: inc/about.php
+msgid "A QR menu for your tables (1000 QR WP plugin included)."
+msgstr ""
+
+#: inc/about.php
+msgid "Table bookings through WhatsApp (Toc Toc Pro plugin included)."
+msgstr ""
+
+#: inc/about.php
+msgid "This free theme stays fully functional: nothing is locked or limited."
+msgstr ""
+
+#: inc/about.php
+msgid "See Tapas Restaurant PRO"
+msgstr ""
+
+#: inc/about.php
+msgid "Compare free and PRO"
+msgstr ""
+
+#: inc/about.php
+msgid "Thank you for choosing Tapas Restaurant!"
+msgstr ""
+
+#: inc/about.php
+msgid "Follow a few short steps to make it yours."
+msgstr ""
+
+#: inc/about.php
+msgid "Dismiss"
+msgstr ""

@@ -1,0 +1,87 @@
+[03-Dec-2026 08:12:10] NOTICE: fpm is running, pid 2541
+[03-Dec-2026 08:12:10] NOTICE: ready to handle connections
+[03-Dec-2026 08:14:28] WARNING: [pool www] child 2547 said into stderr: "objc[2547]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:14:28] WARNING: [pool www] child 2547 said into stderr: "objc[2547]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:14:28] WARNING: [pool www] child 2547 exited on signal 6 (SIGABRT) after 138.049357 seconds from start
+[03-Dec-2026 08:14:28] NOTICE: [pool www] child 2777 started
+[03-Dec-2026 08:14:30] WARNING: [pool www] child 2546 said into stderr: "objc[2546]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:14:30] WARNING: [pool www] child 2546 said into stderr: "objc[2546]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:14:31] WARNING: [pool www] child 2546 exited on signal 6 (SIGABRT) after 140.383515 seconds from start
+[03-Dec-2026 08:14:31] NOTICE: [pool www] child 2780 started
+[03-Dec-2026 08:14:41] WARNING: [pool www] child 2777 said into stderr: "objc[2777]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:14:41] WARNING: [pool www] child 2777 said into stderr: "objc[2777]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:14:41] WARNING: [pool www] child 2777 exited on signal 6 (SIGABRT) after 13.274148 seconds from start
+[03-Dec-2026 08:14:42] NOTICE: [pool www] child 2823 started
+[03-Dec-2026 08:14:42] WARNING: [pool www] child 2823 said into stderr: "objc[2823]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:14:42] WARNING: [pool www] child 2823 said into stderr: "objc[2823]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:14:42] WARNING: [pool www] child 2823 exited on signal 6 (SIGABRT) after 0.749609 seconds from start
+[03-Dec-2026 08:14:42] NOTICE: [pool www] child 2825 started
+[03-Dec-2026 08:15:05] WARNING: [pool www] child 2825 said into stderr: "objc[2825]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:15:05] WARNING: [pool www] child 2825 said into stderr: "objc[2825]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:15:05] WARNING: [pool www] child 2825 exited on signal 6 (SIGABRT) after 22.592510 seconds from start
+[03-Dec-2026 08:15:05] NOTICE: [pool www] child 2828 started
+[03-Dec-2026 08:15:19] WARNING: [pool www] child 2828 said into stderr: "objc[2828]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:15:19] WARNING: [pool www] child 2828 said into stderr: "objc[2828]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:15:19] WARNING: [pool www] child 2828 exited on signal 6 (SIGABRT) after 13.943373 seconds from start
+[03-Dec-2026 08:15:19] NOTICE: [pool www] child 2832 started
+[03-Dec-2026 08:15:38] WARNING: [pool www] child 2780 said into stderr: "objc[2780]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:15:38] WARNING: [pool www] child 2780 said into stderr: "objc[2780]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:15:38] WARNING: [pool www] child 2780 exited on signal 6 (SIGABRT) after 67.753205 seconds from start
+[03-Dec-2026 08:15:38] NOTICE: [pool www] child 2837 started
+[03-Dec-2026 08:15:45] WARNING: [pool www] child 2837 said into stderr: "objc[2837]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:15:45] WARNING: [pool www] child 2837 said into stderr: "objc[2837]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:15:45] WARNING: [pool www] child 2837 exited on signal 6 (SIGABRT) after 6.377574 seconds from start
+[03-Dec-2026 08:15:45] NOTICE: [pool www] child 2839 started
+[03-Dec-2026 08:15:48] WARNING: [pool www] child 2832 said into stderr: "objc[2832]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:15:48] WARNING: [pool www] child 2832 said into stderr: "objc[2832]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:15:48] WARNING: [pool www] child 2832 exited on signal 6 (SIGABRT) after 29.424500 seconds from start
+[03-Dec-2026 08:15:48] NOTICE: [pool www] child 2842 started
+[03-Dec-2026 08:15:52] WARNING: [pool www] child 2839 said into stderr: "objc[2839]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:15:52] WARNING: [pool www] child 2839 said into stderr: "objc[2839]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:15:52] WARNING: [pool www] child 2839 exited on signal 6 (SIGABRT) after 6.917413 seconds from start
+[03-Dec-2026 08:15:52] NOTICE: [pool www] child 2844 started
+[03-Dec-2026 08:15:52] WARNING: [pool www] child 2842 said into stderr: "objc[2842]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:15:52] WARNING: [pool www] child 2842 said into stderr: "objc[2842]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:15:52] WARNING: [pool www] child 2842 exited on signal 6 (SIGABRT) after 4.250511 seconds from start
+[03-Dec-2026 08:15:52] NOTICE: [pool www] child 2846 started
+[03-Dec-2026 08:15:57] WARNING: [pool www] child 2846 said into stderr: "objc[2846]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:15:57] WARNING: [pool www] child 2846 said into stderr: "objc[2846]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:15:57] WARNING: [pool www] child 2846 exited on signal 6 (SIGABRT) after 4.285471 seconds from start
+[03-Dec-2026 08:15:57] NOTICE: [pool www] child 2848 started
+[03-Dec-2026 08:16:00] WARNING: [pool www] child 2844 said into stderr: "objc[2844]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:16:00] WARNING: [pool www] child 2844 said into stderr: "objc[2844]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:16:00] WARNING: [pool www] child 2844 exited on signal 6 (SIGABRT) after 8.434752 seconds from start
+[03-Dec-2026 08:16:00] NOTICE: [pool www] child 2850 started
+[03-Dec-2026 08:37:16] WARNING: [pool www] child 2850 said into stderr: "objc[2850]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:37:16] WARNING: [pool www] child 2850 said into stderr: "objc[2850]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:37:16] WARNING: [pool www] child 2850 exited on signal 6 (SIGABRT) after 1276.417722 seconds from start
+[03-Dec-2026 08:37:16] NOTICE: [pool www] child 3071 started
+[03-Dec-2026 08:37:17] WARNING: [pool www] child 3071 said into stderr: "objc[3071]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:37:17] WARNING: [pool www] child 3071 said into stderr: "objc[3071]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:37:17] WARNING: [pool www] child 3071 exited on signal 6 (SIGABRT) after 0.779292 seconds from start
+[03-Dec-2026 08:37:17] NOTICE: [pool www] child 3074 started
+[03-Dec-2026 08:37:17] WARNING: [pool www] child 3074 said into stderr: "objc[3074]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:37:17] WARNING: [pool www] child 3074 said into stderr: "objc[3074]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:37:17] WARNING: [pool www] child 3074 exited on signal 6 (SIGABRT) after 0.173691 seconds from start
+[03-Dec-2026 08:37:17] NOTICE: [pool www] child 3076 started
+[03-Dec-2026 08:37:31] WARNING: [pool www] child 3076 said into stderr: "objc[3076]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:37:31] WARNING: [pool www] child 3076 said into stderr: "objc[3076]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:37:31] WARNING: [pool www] child 3076 exited on signal 6 (SIGABRT) after 13.391641 seconds from start
+[03-Dec-2026 08:37:31] NOTICE: [pool www] child 3088 started
+[03-Dec-2026 08:37:39] WARNING: [pool www] child 3088 said into stderr: "objc[3088]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:37:39] WARNING: [pool www] child 3088 said into stderr: "objc[3088]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:37:39] WARNING: [pool www] child 3088 exited on signal 6 (SIGABRT) after 8.198754 seconds from start
+[03-Dec-2026 08:37:39] NOTICE: [pool www] child 3095 started
+[03-Dec-2026 08:37:42] WARNING: [pool www] child 2848 said into stderr: "objc[2848]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:37:42] WARNING: [pool www] child 2848 said into stderr: "objc[2848]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:37:42] WARNING: [pool www] child 2848 exited on signal 6 (SIGABRT) after 1305.413614 seconds from start
+[03-Dec-2026 08:37:42] NOTICE: [pool www] child 3098 started
+[03-Dec-2026 08:37:48] WARNING: [pool www] child 3095 said into stderr: "objc[3095]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called."
+[03-Dec-2026 08:37:48] WARNING: [pool www] child 3095 said into stderr: "objc[3095]: +[NSPlaceholderString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug."
+[03-Dec-2026 08:37:48] WARNING: [pool www] child 3095 exited on signal 6 (SIGABRT) after 9.416302 seconds from start
+[03-Dec-2026 08:37:48] NOTICE: [pool www] child 3103 started
+[03-Dec-2026 08:40:01] NOTICE: Terminating ...
+[03-Dec-2026 08:40:01] NOTICE: Terminating ...
+[03-Dec-2026 08:40:01] NOTICE: exiting, bye-bye!
+[03-Dec-2026 08:40:02] NOTICE: fpm is running, pid 3276
+[03-Dec-2026 08:40:02] NOTICE: ready to handle connections
